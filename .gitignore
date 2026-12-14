@@ -1,0 +1,31 @@
+# Python / build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+*.egg
+
+# Experiment outputs, checkpoints, and local datasets
+ckpts/
+models/
+data/
+results/
+tmp/
+*.pt
+*.pth
+*.safetensors
+*.log
+fake_quant/experiments/*/
+!fake_quant/experiments/range_diagnostics/
+fake_quant/experiments/range_diagnostics/results/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+*.swp

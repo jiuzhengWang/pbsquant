@@ -1,0 +1,7 @@
+[submodule "third_party/cutlass"]
+	path = third_party/cutlass
+	url = https://github.com/jiuzhengWang/cutlass.git
+	branch = pbs-aaai27
+[submodule "third_party/fast-hadamard-transform"]
+	path = third_party/fast-hadamard-transform
+	url = https://github.com/Dao-AILab/fast-hadamard-transform.git
